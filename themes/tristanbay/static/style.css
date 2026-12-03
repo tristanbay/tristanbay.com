@@ -122,6 +122,7 @@ footer div {
 	margin-bottom: 12px;
 }
 
+/* this code block was given by Claude */
 .latest::after {
 	content: "";
 	display: block;
